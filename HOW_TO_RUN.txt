@@ -1,0 +1,25 @@
+=============================================
+  HOW TO RUN MANASA EVENTS — NO SERVER NEEDED
+=============================================
+
+This is a pure frontend project (HTML + CSS + JS).
+It does NOT need Node.js, Python, or any server.
+
+OPTION 1 — EASIEST (Double-click to open):
+  1. Extract this ZIP folder anywhere on your computer
+  2. Open the folder
+  3. Double-click "index.html"
+  4. It opens directly in your browser ✓
+
+OPTION 2 — Right-click method:
+  1. Right-click on "index.html"
+  2. Select "Open with" → choose Chrome / Edge / Firefox
+  3. Done ✓
+
+WHY YOU GOT "localhost refused to connect":
+  You typed localhost:XXXX in the browser, which tries
+  to connect to a server. There is no server — just
+  open the file directly from your folder.
+
+ADMIN / DB VIEWER: Contact your administrator for the password.
+=============================================
